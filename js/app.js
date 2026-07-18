@@ -121,7 +121,7 @@ function step2(){
     <p style="color:var(--muted); font-size:13.5px; margin-bottom:16px;">Pick a time that works for you below. Once you've booked, click "I've booked my time" to continue.</p>
     <div style="border:1.5px solid var(--line); border-radius:14px; overflow:hidden;">
       <iframe
-        src="https://calendly.com/your-org/playproof-session?embed_domain=playproof.com&embed_type=Inline"
+        src="https://calendly.com/connect-fanpres/30-product-testing-w-fanpres?embed_domain=playproof.com&embed_type=Inline"
         width="100%"
         height="580"
         frameborder="0"
