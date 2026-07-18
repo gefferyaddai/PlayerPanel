@@ -9,7 +9,53 @@ const state = {
     phone: ''
 };
 
+function toggleFaq(btn){
+    const item = btn.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+}
+
+function updateReferBtn(){
+    const username = document.getElementById('referUsername').value.trim();
+    const email = document.getElementById('referEmail').value.trim();
+    const password = document.getElementById('referPassword').value;
+    const confirmPassword = document.getElementById('referConfirmPassword').value;
+    const errorEl = document.getElementById('referError');
+
+    const usernameOk = username.length >= 3;
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    const passwordOk = password.length >= 6;
+    const passwordsMatch = password === confirmPassword;
+
+    let message = '';
+    if(confirmPassword.length > 0 && !passwordsMatch) message = "Passwords don't match.";
+    errorEl.textContent = message;
+
+    const valid = usernameOk && emailOk && passwordOk && passwordsMatch;
+    document.getElementById('referBtn').disabled = !valid;
+}
+
+function generateReferralLink(){
+    const username = document.getElementById('referUsername').value.trim();
+    const code = btoa(username).replace(/[^a-zA-Z0-9]/g, '').slice(0, 8).toUpperCase() || 'PLAYPR00F';
+    const link = `https://playproof.com/join?ref=${code}`;
+    document.getElementById('referLinkText').textContent = link;
+    document.getElementById('referResult').classList.add('show');
+}
+
+function copyReferralLink(){
+    const text = document.getElementById('referLinkText').textContent;
+    navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('referCopyBtn');
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 1800);
+    });
+}
+
 function startFlow(){ state.step = 1; render(); }
+
 
 function setProgress(){
     const bar = document.getElementById('progressBar');
@@ -128,7 +174,6 @@ function step2(){
         style="display:block;">
       </iframe>
     </div>
-    <p style="color:#9297b3; font-size:11.5px; margin-top:10px;">Replace the Calendly link above with your real scheduling page URL.</p>
     <div class="back-row">
       <button class="back-btn" onclick="goStep(1)">Back</button>
       <button class="continue-btn" onclick="goStep(3)">I've booked my time
