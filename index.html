@@ -7,7 +7,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
-
 </head>
 <body>
 
@@ -22,6 +21,7 @@
         <a href="#how">How it works</a>
         <a href="#whatyoudo">What you'll do</a>
         <a href="#faq">FAQ</a>
+        <a href="#refer">Refer &amp; Earn</a>
         <a href="#about">About us</a>
       </div>
       <button class="signin-btn">Sign in</button>
@@ -146,6 +146,142 @@
         <div class="progress" id="progressBar"></div>
       </div>
       <div class="app-card-body" id="cardBody"></div>
+    </div>
+  </div>
+</div>
+
+<div class="refer-section" id="refer">
+  <div class="container">
+    <div class="flow-heading">
+      <span class="eyebrow">Refer &amp; earn</span>
+      <h2>Create an account</h2>
+      <p>Create an account, grab your personal link, and earn $10 CAD for every person who signs up through it and completes a testing session.</p>
+    </div>
+
+    <div class="refer-grid">
+      <div class="refer-steps">
+        <div class="refer-step">
+          <div class="refer-step-num">1</div>
+          <div>
+            <h3>Create an account</h3>
+            <p>Choose a username and password to set up your account — no cost, no commitment.</p>
+          </div>
+        </div>
+        <div class="refer-step">
+          <div class="refer-step-num">2</div>
+          <div>
+            <h3>Get your link</h3>
+            <p>We generate a unique referral link just for you to share however you like.</p>
+          </div>
+        </div>
+        <div class="refer-step">
+          <div class="refer-step-num">3</div>
+          <div>
+            <h3>Earn $10 CAD per signup</h3>
+            <p>Once someone signs up through your link and completes their testing session, $10 CAD is on its way to you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="refer-card" id="referCard">
+        <h3>Create your account</h3>
+        <p class="refer-card-sub">Fill in your details to generate your personal link.</p>
+        <input type="text" id="referUsername" class="refer-input" placeholder="Username" oninput="updateReferBtn()" autocomplete="username">
+        <input type="email" id="referEmail" class="refer-input" placeholder="Email address" oninput="updateReferBtn()" autocomplete="email">
+        <input type="password" id="referPassword" class="refer-input" placeholder="Password" oninput="updateReferBtn()" autocomplete="new-password">
+        <input type="password" id="referConfirmPassword" class="refer-input" placeholder="Confirm password" oninput="updateReferBtn()" autocomplete="new-password">
+        <p class="refer-error" id="referError"></p>
+        <button class="continue-btn" id="referBtn" disabled onclick="generateReferralLink()">
+          Get my referral link
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0d1226" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="refer-result" id="referResult">
+          <div class="refer-link-row">
+            <span id="referLinkText"></span>
+            <button class="refer-copy-btn" onclick="copyReferralLink()" id="referCopyBtn">Copy</button>
+          </div>
+          <p class="refer-note">Share this link — you'll earn $10 CAD for every signup that completes a testing session.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="faq-section" id="faq">
+  <div class="container">
+    <div class="flow-heading">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered</h2>
+      <p>Everything you need to know before your first session.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Is this legit? Where does my money come from?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>PlayProof works with product teams who need real feedback on their apps. Your consultant loads your testing account with credits so you can play, explore, and give feedback — you're never asked to spend your own money.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Do I need to already have an account with these apps?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>No — if you don't have an account, your consultant will walk you through creating one and verifying your identity during your session.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>How long does a session take?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>Most sessions run about 15–30 minutes, covering account setup, guided testing, and a short feedback conversation.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>How and when do I get paid?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>Compensation varies by study and is sent shortly after your session wraps up. Your consultant will confirm the details and timing with you directly.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Why do you ask which apps I already use?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>Studies are looking for people testing an app for the first time, so we ask up front to make sure we match you with the right session.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>What if I'm not eligible?</span>
+          <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a"><p>Eligibility depends on the specific study. If you don't qualify for this one, keep an eye out — new opportunities open up regularly.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <span class="eyebrow" style="color:var(--lime);">About us</span>
+      <h2>Better apps start with real people</h2>
+      <p>PlayProof connects everyday users with product teams who need honest, first-hand feedback. We handle the scheduling, the setup, and the details — you just bring your honest opinion and get paid for your time.</p>
+      <p>Every session is guided by a real consultant, one-on-one, so there's never any guesswork about what to do or what happens next.</p>
+    </div>
+    <div class="about-stats">
+      <div class="about-stat">
+        <strong>1:1</strong>
+        <span>Guided sessions with a real consultant</span>
+      </div>
+      <div class="about-stat">
+        <strong>15–30 min</strong>
+        <span>Typical session length</span>
+      </div>
+      <div class="about-stat">
+        <strong>Zero</strong>
+        <span>Cost to you — credits are provided</span>
+      </div>
     </div>
   </div>
 </div>
