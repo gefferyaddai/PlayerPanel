@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayProof — My Referrals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <link href="../css/Referrals.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+    <!-- ========== SIDEBAR ========== -->
+    <aside class="sidebar">
+        <div class="sb-logo">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6 2h9a5 5 0 0 1 0 10H9v10H6V2z" fill="#C6F13B"/></svg>
+            PlayProof
+        </div>
+        <nav class="sb-nav">
+            <a class="sb-link" href="Dashboard.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/></svg>
+                Overview
+            </a>
+            <a class="sb-link active" href="Referrals.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19c.5-3.5 3-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="8.5" r="2.4"/><path d="M15.5 13.2c2.6.4 4 2 4.4 4.3"/></svg>
+                My Referrals
+            </a>
+            <a class="sb-link" href="Earnings.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1.4 1.1-2 2.5-2s2.5.7 2.5 2c0 2.5-5 1.5-5 4 0 1.3 1.1 2 2.5 2s2.5-.6 2.5-2"/></svg>
+                Earnings
+            </a>
+            <a class="sb-link" href="Payouts.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+                Payouts
+            </a>
+            <a class="sb-link" href="Settings.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 13.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V20a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H4a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3H10a1.7 1.7 0 0 0 1-1.5V4a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9V10a1.7 1.7 0 0 0 1.5 1H20a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+                Settings
+            </a>
+        </nav>
+        <div class="sb-spacer"></div>
+        <a class="sb-help" href="#">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2c0-1.3 1.1-2.2 2.5-2.2s2.5.8 2.5 2.1c0 1.6-2.3 1.6-2.5 3.4M12 17h.01"/></svg>
+            Help &amp; Support
+        </a>
+        <div class="sb-profile">
+            <div class="sb-avatar">
+                <img src="https://i.pravatar.cc/80?img=13" alt="Jordan Mensah">
+                <span class="dot"></span>
+            </div>
+            <div>
+                <div class="sb-profile-name">Jordan Mensah</div>
+                <div class="sb-profile-email">jordan.mensah@example.com</div>
+            </div>
+            <svg class="sb-caret" viewBox="0 0 24 24" fill="none" stroke="#8890b3" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+    </aside>
+
+    <!-- ========== MAIN ========== -->
+    <main class="main">
+        <div class="topbar">
+            <div class="topbar-welcome">Welcome back, <strong>Jordan</strong></div>
+            <div class="topbar-right">
+                <div class="bell-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M6 8a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+                    <span class="bell-dot"></span>
+                </div>
+                <img class="topbar-avatar" src="https://i.pravatar.cc/80?img=13" alt="Jordan Mensah">
+            </div>
+        </div>
+
+        <div class="page-head-row">
+            <div class="page-head">
+                <h1>My Referrals</h1>
+                <p>Track everyone who joined using your referral link.</p>
+            </div>
+            <button class="top-copy-btn" onclick="copyDashLink()">
+                <span id="topCopyLabel">Copy referral link</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0d1226" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>
+            </button>
+        </div>
+
+        <div class="icon-stats-row">
+            <div class="card icon-stat-card">
+                <div class="icon-stat-icon" style="background:#eaf0ff;"><svg viewBox="0 0 24 24" fill="none" stroke="#1E3A8A" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19c.5-3.5 3-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="8.5" r="2.4"/><path d="M15.5 13.2c2.6.4 4 2 4.4 4.3"/></svg></div>
+                <div>
+                    <div class="icon-stat-label">Total referrals</div>
+                    <div class="icon-stat-value">24</div>
+                </div>
+            </div>
+            <div class="card icon-stat-card">
+                <div class="icon-stat-icon" style="background: var(--green-bg);"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
+                <div>
+                    <div class="icon-stat-label">Completed</div>
+                    <div class="icon-stat-value">17</div>
+                </div>
+            </div>
+            <div class="card icon-stat-card">
+                <div class="icon-stat-icon" style="background: var(--orange-bg);"><svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+                <div>
+                    <div class="icon-stat-label">Pending</div>
+                    <div class="icon-stat-value">5</div>
+                </div>
+            </div>
+            <div class="card icon-stat-card">
+                <div class="icon-stat-icon" style="background:#fde8e8;"><svg viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg></div>
+                <div>
+                    <div class="icon-stat-label">Declined</div>
+                    <div class="icon-stat-value">2</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card link-bar-card">
+            <div class="link-bar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#101323" stroke-width="1.8"><path d="M10 14a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 1 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 1 0 5.7 5.7l1-1"/></svg></div>
+            <input class="link-bar-input" type="text" readonly value="playproof.com/join/JORDAN17" id="dashRefLink">
+            <button class="link-bar-copy" onclick="copyDashLink()">
+                <span id="dashCopyLabel">Copy link</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0d1226" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>
+            </button>
+            <button class="link-bar-share">
+                Share
+                <svg viewBox="0 0 24 24" fill="none" stroke="#1E3A8A" stroke-width="1.8"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
+            </button>
+            <p class="link-bar-note">You earn when an eligible referral completes their first testing session.</p>
+        </div>
+
+        <div class="dash-grid">
+            <!-- LEFT COLUMN -->
+            <div class="left-col">
+                <div class="card">
+                    <div class="activity-head">
+                        <h3>Referral activity</h3>
+                    </div>
+                    <div class="activity-controls" style="margin-bottom:20px;">
+                        <label class="ac-search">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                            <input type="text" placeholder="Search by name or email">
+                        </label>
+                        <label class="ac-select">
+                            <select>
+                                <option>All statuses</option>
+                                <option>Completed</option>
+                                <option>Session booked</option>
+                                <option>Survey started</option>
+                                <option>In review</option>
+                                <option>Not eligible</option>
+                            </select>
+                        </label>
+                        <label class="ac-select">
+                            <select>
+                                <option>Date joined</option>
+                                <option>Reward</option>
+                                <option>Current stage</option>
+                            </select>
+                        </label>
+                        <button class="ac-export">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3v12M8 11l4 4 4-4"/><path d="M5 19h14"/></svg>
+                            Export CSV
+                        </button>
+                    </div>
+
+                    <table class="rt-table">
+                        <thead>
+                        <tr><th>Referral</th><th>Date joined</th><th>Current stage</th><th>Last activity</th><th>Reward</th><th></th></tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#8b5cf6;">A</div>
+                                    <div class="ref-row-info"><strong>Ama K.</strong><span>ama.k@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 17, 2026</td>
+                            <td><span class="status-badge status-completed"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>Completed</span></td>
+                            <td class="rt-joined">Jul 18, 2026</td>
+                            <td class="rt-earnings">$25.00</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#2563eb;">M</div>
+                                    <div class="ref-row-info"><strong>Michael T.</strong><span>michael.t@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 16, 2026</td>
+                            <td><span class="status-badge status-booked"><svg viewBox="0 0 24 24" fill="none" stroke="#1E3A8A" stroke-width="1.8"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Session booked</span></td>
+                            <td class="rt-joined">Jul 17, 2026</td>
+                            <td class="rt-earnings pending">Pending</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#f97316;">S</div>
+                                    <div class="ref-row-info"><strong>Sarah A.</strong><span>sarah.a@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 14, 2026</td>
+                            <td><span class="status-badge status-review"><svg viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>In review</span></td>
+                            <td class="rt-joined">Jul 16, 2026</td>
+                            <td class="rt-earnings pending">Pending</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#10b981;">D</div>
+                                    <div class="ref-row-info"><strong>David N.</strong><span>david.n@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 10, 2026</td>
+                            <td><span class="status-badge status-completed"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg>Completed</span></td>
+                            <td class="rt-joined">Jul 12, 2026</td>
+                            <td class="rt-earnings">$25.00</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#0ea5e9;">K</div>
+                                    <div class="ref-row-info"><strong>Kwame B.</strong><span>kwame.b@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 8, 2026</td>
+                            <td><span class="status-badge status-booked" style="background:#f1f2f7; color:#4b5169; border-color:var(--line);"><svg viewBox="0 0 24 24" fill="none" stroke="#4b5169" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg>Survey started</span></td>
+                            <td class="rt-joined">Jul 8, 2026</td>
+                            <td class="rt-earnings pending">Pending</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="ref-row-name">
+                                    <div class="rt-avatar-letter" style="background:#ef4444;">N</div>
+                                    <div class="ref-row-info"><strong>Nadia O.</strong><span>nadia.o@email.com</span></div>
+                                </div>
+                            </td>
+                            <td class="rt-joined">Jul 5, 2026</td>
+                            <td><span class="status-badge" style="background:#fde8e8; color:#dc2626;"><svg viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9l-6 6M9 9l6 6"/></svg>Not eligible</span></td>
+                            <td class="rt-joined">Jul 5, 2026</td>
+                            <td class="rt-earnings pending">—</td>
+                            <td><button class="rt-menu-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button></td>
+                        </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="table-footer">
+                        <span class="table-count">Showing 1–6 of 24 referrals</span>
+                        <div class="pagination">
+                            <button class="page-nav-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+                            <div class="page-num active">1</div>
+                            <div class="page-num">2</div>
+                            <div class="page-num">3</div>
+                            <div class="page-num">4</div>
+                            <button class="page-nav-btn"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="right-col">
+                <div class="card">
+                    <h3 style="font-size:19px; margin-bottom:20px;">Referral journey</h3>
+                    <div class="journey-steps">
+                        <div class="journey-step">
+                            <div class="journey-step-icon" style="background: var(--blue);"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M10 14a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 1 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 1 0 5.7 5.7l1-1"/></svg></div>
+                            <div class="journey-connector"></div>
+                            <div class="journey-bar jb-blue">Link opened <span class="jb-value">38</span></div>
+                        </div>
+                        <div class="journey-step">
+                            <div class="journey-step-icon" style="background: var(--green);"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h4"/></svg></div>
+                            <div class="journey-connector"></div>
+                            <div class="journey-bar jb-green">Survey completed <span class="jb-value">29</span></div>
+                        </div>
+                        <div class="journey-step">
+                            <div class="journey-step-icon" style="background: var(--blue);"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></div>
+                            <div class="journey-connector"></div>
+                            <div class="journey-bar jb-blue">Session booked <span class="jb-value">22</span></div>
+                        </div>
+                        <div class="journey-step">
+                            <div class="journey-step-icon" style="background: var(--green);"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+                            <div class="journey-bar jb-green">Testing completed <span class="jb-value">17</span></div>
+                        </div>
+                    </div>
+                    <div class="completion-rate">
+                        <strong>45%</strong>
+                        <span>completion rate</span>
+                    </div>
+                    <div class="info-banner">
+                        <div class="info-banner-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 16v-4M12 8h.01"/><circle cx="12" cy="12" r="9"/></svg></div>
+                        <p>Rewards become available after a referral completes all required testing steps.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="../js/Referrals.js"></script>
+</body>
+</html>
